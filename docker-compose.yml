@@ -1,0 +1,29 @@
+services:
+  web:
+    image: nginx:alpine
+    container_name: streampulse-web
+    ports:
+      - "8080:80"
+    volumes:
+      - ./public:/usr/share/nginx/html:ro
+    networks:
+      front:
+        gw_priority: 1
+      streampulse-net: {}
+
+  db:
+    image: postgres:16-alpine
+    container_name: streampulse-db
+    env_file: .env
+    volumes:
+      - pg_streampulse_data:/var/lib/postgresql/data
+    networks:
+      - streampulse-net
+
+networks:
+  front:
+  streampulse-net:
+    internal: true
+
+volumes:
+  pg_streampulse_data:
