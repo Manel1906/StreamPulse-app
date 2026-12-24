@@ -4,6 +4,12 @@ StreamPulse est une plateforme de streaming vidéo pensée pour le confort visue
 
 Ce dépôt contient l'environnement de développement du projet : un serveur web Nginx qui affiche la page d'attente, et une base de données PostgreSQL. Les deux tournent dans Docker.
 
+## Liens du projet
+
+- Tableau Trello : [Voir le tableau](https://trello.com/b/MP5UGQr4/streampulse)
+- Maquettes Figma : [Voir les maquettes](https://www.figma.com/design/sHpovGuCMqrMlisQbRaqYT/Maquettage-StreamPulse?node-id=0-1)
+
+
 ## Prérequis
 
 - [Git](https://git-scm.com/)
@@ -78,7 +84,3 @@ StreamPulse-app/
 
 Les messages de commit suivent la norme [Conventional Commits](https://www.conventionalcommits.org/fr/) : `feat:`, `fix:`, `docs:`, `chore:`.
 
-## Liens du projet
-
-- Tableau Trello : [À COMPLÉTER](https://trello.com/)
-- Maquettes Figma : [À COMPLÉTER](https://www.figma.com/)
